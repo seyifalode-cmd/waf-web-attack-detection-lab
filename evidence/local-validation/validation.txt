@@ -1,0 +1,21 @@
+# validation/check_project.sh — 2026-11-27T04:07Z — GNU bash, version 3.2.57(1)-release (arm64-apple-darwin26)
+PASS  bash syntax: code/01-start-lab.sh
+PASS  bash syntax: code/02-sql-injection.sh
+PASS  bash syntax: code/03-brute-force.sh
+PASS  bash syntax: code/04-detect-brute-force.sh
+PASS  bash syntax: code/05-start-rate-limit.sh
+PASS  bash syntax: code/stop-lab.sh
+PASS  bash syntax: validation/check_project.sh
+PASS  rate limit zone defined
+PASS  rate is 10 requests per minute
+PASS  login path returns 429
+PASS  only the login path is limited
+PASS  two attack spikes alerted
+PASS  attacker address flagged
+PASS  baseline address not flagged
+PASS  50-per-minute spike counted
+PASS  high threshold silences alerts
+PASS  source PDF matches manifest
+PASS  all local Markdown links resolve
+
+18 passed, 0 failed
